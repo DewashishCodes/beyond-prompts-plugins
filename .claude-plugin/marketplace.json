@@ -1,0 +1,14 @@
+{
+  "name": "beyond-prompts-workshop",
+  "description": "Plugins from the Beyond Prompts AI workshop (ICEI 2026, SIT Pune)",
+  "owner": {
+    "name": "Beyond Prompts Workshop"
+  },
+  "plugins": [
+    {
+      "name": "cbse-maths-pyq",
+      "source": "./plugins/cbse-maths-pyq",
+      "description": "CBSE Class 10 Maths (Standard 041 / Basic 241) PYQ-style practice: chapter questions, same-pattern twins and full 80-mark mock papers with answers"
+    }
+  ]
+}

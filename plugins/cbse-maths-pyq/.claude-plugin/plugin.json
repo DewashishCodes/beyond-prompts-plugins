@@ -1,0 +1,9 @@
+{
+  "name": "cbse-maths-pyq",
+  "description": "CBSE Class 10 Maths (Standard 041 / Basic 241) PYQ-style practice: chapter questions, same-pattern twins and full 80-mark mock papers with answers",
+  "version": "1.0.0",
+  "author": {
+    "name": "Beyond Prompts Workshop"
+  },
+  "keywords": ["cbse", "maths", "class-10", "pyq", "exam-practice"]
+}
